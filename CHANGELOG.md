@@ -11,6 +11,15 @@ research program itself (as opposed to document changes), see
 ### Added
 
 - Star history chart in the README.
+- `scripts/check_links.py` and a `links` CI workflow: every relative Markdown
+  link and `#anchor` in the repository is checked on push and pull request.
+
+### Fixed
+
+- 17 links to benchmark and failure-case entries (`#core-ai-7-bm-00N`,
+  `#core-ai-7-fc-00N`) pointed at anchors that did not exist, because the
+  headings' generated slugs include their titles. Each entry now carries a
+  stable explicit anchor with the short id.
 
 ## [0.2.0] — 2026-07-21
 
