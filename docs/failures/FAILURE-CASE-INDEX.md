@@ -10,6 +10,8 @@ beyond what is already disclosed in the evidence registry.
 
 ---
 
+<a id="core-ai-7-fc-001"></a>
+
 ## CORE-AI-7-FC-001 — Interrupted write during durable-storage mutation
 
 **Affected layer.** L3 — Memory & Retrieval.
@@ -33,6 +35,8 @@ validation chain; see
 are not characterized; behavior under concurrent multi-writer access is
 out of scope (single-writer by design).
 
+<a id="core-ai-7-fc-002"></a>
+
 ## CORE-AI-7-FC-002 — Single agent failure in a multi-agent task graph
 
 **Affected layer.** L6 — Agent Coordination.
@@ -55,6 +59,8 @@ failure; see
 **Remaining uncertainty.** Tested at small/moderate graph scale only;
 behavior under adversarial or Byzantine agent behavior (an agent that
 fails in a misleading rather than an honest way) is not characterized.
+
+<a id="core-ai-7-fc-003"></a>
 
 ## CORE-AI-7-FC-003 — Ungrounded generation on an unanswerable question
 
@@ -80,6 +86,8 @@ governance gate before results are accepted as grounded.
 private and self-defined; behavior with a live large local model (rather
 than the extractive backend used for this measurement) is not yet
 covered.
+
+<a id="core-ai-7-fc-004"></a>
 
 ## CORE-AI-7-FC-004 — Retrieval-recall degradation under heavy deletion
 

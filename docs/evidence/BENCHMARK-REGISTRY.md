@@ -15,6 +15,8 @@ confirmed the result). All entries below are **Controlled**; none are
 
 ---
 
+<a id="core-ai-7-bm-001"></a>
+
 ## CORE-AI-7-BM-001 — Local compute substrate comparison
 
 - **System/component.** L1 Compute & Runtime — dense matrix-multiplication
@@ -40,6 +42,8 @@ confirmed the result). All entries below are **Controlled**; none are
 - **Limitations.** Single hardware class; no GPU/distributed regime; no
   large-matrix regime beyond the tested dimensions.
 
+<a id="core-ai-7-bm-002"></a>
+
 ## CORE-AI-7-BM-002 — Approximate nearest-neighbor retrieval
 
 - **System/component.** L3 Memory & Retrieval — approximate
@@ -60,6 +64,8 @@ confirmed the result). All entries below are **Controlled**; none are
 - **Limitations.** Single corpus scale and dimensionality; no
   high-delete-fraction/compaction stress test; no multi-process
   concurrent-access test.
+
+<a id="core-ai-7-bm-003"></a>
 
 ## CORE-AI-7-BM-003 — Offline retrieval-augmented generation pipeline
 
@@ -88,6 +94,8 @@ confirmed the result). All entries below are **Controlled**; none are
 - **Reproduction status.** Controlled.
 - **Limitations.** Small fixed corpus; no live large-model backend in the
   loop; not production-scale.
+
+<a id="core-ai-7-bm-004"></a>
 
 ## CORE-AI-7-BM-004 — Durable storage crash recovery
 
